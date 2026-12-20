@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F8F5F6"/>
+  <ellipse cx="200" cy="362" rx="92" ry="12" fill="#E3D4DA" opacity="0.55"/>
+  <!-- Trench coat silhouette -->
+  <path d="M150 62 L176 48 Q200 62 224 48 L250 62 L292 128 L272 285 L254 282 L262 152 L248 142 L262 346 L138 346 L152 142 L138 152 L146 282 L128 285 L108 128 Z" fill="#D8C3B4" stroke="#B79E8D" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Inner lining & lapel -->
+  <path d="M176 48 L200 132 L224 48" fill="#EFE4DB"/>
+  <path d="M150 62 L176 48 L200 132 L162 122 Z" fill="#C9B09E" stroke="#B79E8D" stroke-width="1.5"/>
+  <path d="M250 62 L224 48 L200 132 L238 122 Z" fill="#C9B09E" stroke="#B79E8D" stroke-width="1.5"/>
+  <!-- Center placket -->
+  <line x1="200" y1="132" x2="200" y2="346" stroke="#B79E8D" stroke-width="2"/>
+  <!-- Waist belt -->
+  <rect x="148" y="190" width="104" height="18" rx="4" fill="#C9B09E" stroke="#A68B79" stroke-width="1.5"/>
+  <rect x="188" y="187" width="24" height="24" rx="4" fill="#FAF7F8" stroke="#A68B79" stroke-width="2.5"/>
+  <path d="M208 208 L228 274 L212 278 L198 208 Z" fill="#D8C3B4" stroke="#B79E8D" stroke-width="1.5"/>
+  <!-- Double-breasted buttons -->
+  <circle cx="178" cy="156" r="5" fill="#6F564B"/>
+  <circle cx="222" cy="156" r="5" fill="#6F564B"/>
+  <circle cx="178" cy="178" r="5" fill="#6F564B"/>
+  <circle cx="222" cy="178" r="5" fill="#6F564B"/>
+  <circle cx="178" cy="232" r="5" fill="#6F564B"/>
+  <circle cx="222" cy="232" r="5" fill="#6F564B"/>
+  <!-- Pocket flaps -->
+  <path d="M150 258 L182 254 L182 272 L152 276 Z" fill="#C9B09E" stroke="#B79E8D" stroke-width="1.5"/>
+  <path d="M250 258 L218 254 L218 272 L248 276 Z" fill="#C9B09E" stroke="#B79E8D" stroke-width="1.5"/>
+</svg>

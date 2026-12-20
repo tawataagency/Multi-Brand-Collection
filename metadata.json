@@ -1,0 +1,8 @@
+{
+  "name": "مولتی برند شیراز",
+  "description": "پیش‌نمایش فروشگاه اینترنتی مولتی برند شیراز — فروش آنلاین پوشاک زنانه و دخترانه از برندهای متنوع",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

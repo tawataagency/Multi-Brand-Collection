@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F8F5F6"/>
+  <ellipse cx="200" cy="348" rx="88" ry="11" fill="#E3D4DA" opacity="0.55"/>
+  <!-- Cardigan body & sleeves -->
+  <path d="M156 76 Q200 100 244 76 L278 96 L316 254 L276 266 L252 152 L252 316 L148 316 L148 152 L124 266 L84 254 L122 96 Z" fill="#EBD7DF" stroke="#C9A3B3" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Ribbed V-neck opening -->
+  <path d="M168 82 L200 166 L232 82" stroke="#B98A9E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M174 80 L200 156 L226 80 Q200 94 174 80 Z" fill="#F8F5F6"/>
+  <!-- Vertical placket -->
+  <rect x="193" y="162" width="14" height="154" fill="#DFC3CE" stroke="#C9A3B3" stroke-width="1.2"/>
+  <!-- Ribbed cuffs & hem -->
+  <rect x="148" y="294" width="104" height="22" fill="#DFC3CE" stroke="#C9A3B3" stroke-width="1.5"/>
+  <path d="M84 244 L124 256 L124 266 L84 254 Z" fill="#DFC3CE" stroke="#C9A3B3" stroke-width="1.5"/>
+  <path d="M316 244 L276 256 L276 266 L316 254 Z" fill="#DFC3CE" stroke="#C9A3B3" stroke-width="1.5"/>
+  <!-- Subtle knit texture lines -->
+  <g stroke="#D9B7C5" stroke-width="1.5" opacity="0.65">
+    <line x1="166" y1="120" x2="166" y2="288"/>
+    <line x1="180" y1="145" x2="180" y2="288"/>
+    <line x1="220" y1="145" x2="220" y2="288"/>
+    <line x1="234" y1="120" x2="234" y2="288"/>
+  </g>
+  <!-- Pearl buttons -->
+  <circle cx="200" cy="186" r="5" fill="#FFF9FA" stroke="#B98A9E" stroke-width="1.5"/>
+  <circle cx="200" cy="218" r="5" fill="#FFF9FA" stroke="#B98A9E" stroke-width="1.5"/>
+  <circle cx="200" cy="250" r="5" fill="#FFF9FA" stroke="#B98A9E" stroke-width="1.5"/>
+  <circle cx="200" cy="282" r="5" fill="#FFF9FA" stroke="#B98A9E" stroke-width="1.5"/>
+</svg>

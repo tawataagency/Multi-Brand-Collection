@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F8F5F6"/>
+  <ellipse cx="200" cy="356" rx="105" ry="12" fill="#E3D4DA" opacity="0.55"/>
+  <!-- Waistband -->
+  <rect x="144" y="64" width="112" height="22" rx="4" fill="#3B2B34" stroke="#241920" stroke-width="1.5"/>
+  <!-- Pleated A-line body -->
+  <path d="M146 86 L254 86 L306 332 Q200 348 94 332 Z" fill="#4A3642" stroke="#2B1E26" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Highlighted folds -->
+  <path d="M158 86 L124 334 L142 336 L170 86 Z" fill="#5D4553"/>
+  <path d="M180 86 L160 338 L178 339 L192 86 Z" fill="#634959"/>
+  <path d="M204 86 L202 340 L220 339 L216 86 Z" fill="#5A4150"/>
+  <path d="M228 86 L242 337 L260 335 L240 86 Z" fill="#654B5A"/>
+  <path d="M248 86 L280 333 L294 332 L254 86 Z" fill="#3F2D38"/>
+  <!-- Deep shadow pleat seams -->
+  <g stroke="#291D24" stroke-width="1.5" opacity="0.7">
+    <line x1="158" y1="86" x2="124" y2="334"/>
+    <line x1="172" y1="86" x2="148" y2="337"/>
+    <line x1="186" y1="86" x2="174" y2="339"/>
+    <line x1="200" y1="86" x2="200" y2="340"/>
+    <line x1="214" y1="86" x2="226" y2="339"/>
+    <line x1="228" y1="86" x2="252" y2="337"/>
+    <line x1="242" y1="86" x2="278" y2="334"/>
+  </g>
+</svg>

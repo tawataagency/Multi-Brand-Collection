@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F8F5F6"/>
+  <ellipse cx="206" cy="316" rx="126" ry="15" fill="#E3D4DA" opacity="0.6"/>
+  <!-- Stiletto heel -->
+  <path d="M98 205 L122 206 L112 312 L100 312 Z" fill="#B84B78" stroke="#8C3358" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Sole curve -->
+  <path d="M100 312 L112 312 L116 250 Q148 258 190 296 Q240 314 316 306 L316 298 Q242 304 196 286 Q152 246 116 238 Z" fill="#5A223B"/>
+  <!-- Upper blush-rose satin pump -->
+  <path d="M90 162 Q94 128 118 118 Q132 146 154 192 Q188 242 252 248 Q298 254 322 290 Q324 300 312 302 Q240 308 192 288 Q144 244 106 232 Q84 224 90 162 Z" fill="#DF7FA5" stroke="#B84B78" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Inner lining -->
+  <path d="M118 118 Q132 146 154 192 Q186 240 248 248 Q210 246 168 208 Q138 176 118 118 Z" fill="#F6DCE7"/>
+  <!-- Slingback strap -->
+  <path d="M108 158 Q74 176 80 202 Q88 214 114 204" stroke="#C85A89" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="96" cy="204" r="5" fill="#FCEEF3" stroke="#9F3B66" stroke-width="1.5"/>
+  <!-- Gloss highlight -->
+  <path d="M196 256 Q248 262 288 282" stroke="#FADBE8" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+</svg>
